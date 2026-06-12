@@ -1,0 +1,98 @@
+/* HOME WRAPPER */
+.home-page {
+  min-height: 100vh;
+  width: 100%;
+
+  background: linear-gradient(135deg,#4f46e5,#7c3aed,#9333ea) !important;
+
+  color: white;
+}
+
+
+/* HERO SECTION (your code) */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 80px;
+  gap: 50px;
+}
+
+.hero-content h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 20px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+/* IMAGE */
+.hero-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* FEATURES */
+.features-section {
+  padding: 60px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+.feature-box {
+  background: rgba(255,255,255,0.15);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* STATS */
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  padding: 60px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.stat-card h2 {
+  color: #4f46e5;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .features-grid,
+  .stats-section {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,31 @@
+.jobs-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:20px;
+}
+
+.job-card{
+  background:white;
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 8px 24px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.job-card:hover{
+  transform:translateY(-5px);
+}
+
+.apply-btn{
+  width:100%;
+  margin-top:15px;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed
+  );
+  color:white;
+}

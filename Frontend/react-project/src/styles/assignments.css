@@ -1,0 +1,68 @@
+.assignments-page{
+  width:100%;
+}
+
+.page-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+}
+
+.search-box{
+  width:300px;
+  padding:12px;
+  border:1px solid #ddd;
+  border-radius:10px;
+}
+
+.assignment-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:20px;
+}
+
+.assignment-card{
+  background:white;
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 8px 24px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.assignment-card:hover{
+  transform:translateY(-5px);
+}
+
+.assignment-info{
+  display:flex;
+  justify-content:space-between;
+  margin:15px 0;
+}
+
+.status{
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:600;
+}
+
+.pending{
+  background:#fef3c7;
+  color:#b45309;
+}
+
+.submitted{
+  background:#dcfce7;
+  color:#15803d;
+}
+
+.submit-btn{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#2563eb;
+  color:white;
+  cursor:pointer;
+}

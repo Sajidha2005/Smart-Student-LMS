@@ -1,0 +1,62 @@
+/* AUTH PAGE WRAPPER */
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg,#4f46e5,#7c3aed,#9333ea);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* YOUR EXISTING CARD STYLE */
+.card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 20px;
+
+  padding: 40px;
+  color: white;
+
+  width: 100%;
+  max-width: 400px;
+
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+}
+
+/* INPUTS (your JSX uses raw input/select) */
+.card input,
+.card select {
+  width: 100%;
+  padding: 14px;
+
+  margin: 10px 0;
+
+  border: none;
+  border-radius: 10px;
+
+  outline: none;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  padding: 12px;
+
+  background: white;
+  color: #4f46e5;
+
+  border: none;
+  border-radius: 10px;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
